@@ -14,4 +14,59 @@ The **Portal Order Approval Workflow** is a local utility that acts as an orches
 
 * **Source:** WooCommerce B2B Store (colorcentral.colorcorp.com.au)
 * **Destination:** Monday.com
-* **Orchestration:** Google Antigravity (via MCP Server)
+* **Orchestration:** Python Automation (Requests, Pandas, WeasyPrint)
+
+## 📁 Repository Structure
+
+```
+franchise-order-automation/
+├── data/                  # Static data files (e.g., store mappings)
+├── samples/               # Sample order data for testing
+│   ├── woocommerce_raw/   # Raw JSON from WooCommerce
+│   ├── flattened_orders/  # Flattened/Normalized JSON
+├── src/                   # Source code
+│   ├── integrations/      # API clients (Woo, Monday, Email)
+│   ├── workflows/         # Core workflow logic
+│   ├── pdf/               # PDF generation templates & logic
+│   └── utils/             # Helper utilities
+├── tests/                 # Unit and integration tests
+├── .env.example           # Environment variable template
+├── requirements.txt       # Python dependencies
+└── PRD.md                 # Product Requirements Document
+```
+
+## 🛠 Setup & Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone <repo-url>
+   cd Portal-Order-Approval-Workflow
+   ```
+
+2. **Set up Python Environment:**
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   pip install -r requirements.txt
+   ```
+
+3. **Configure Environment:**
+   Copy `.env.example` to `.env` and fill in your API keys:
+   ```bash
+   cp .env.example .env
+   # Edit .env with your credentials
+   ```
+
+## 🧪 Running Tests
+
+To run the test suite:
+```bash
+pytest
+```
+
+## 📜 Workflow Implementation Plan
+
+See [Implementation Plan](implementation_plan.md) for details on the progress.
+
+---
+**Note:** This project follows strict development rules outlined in `PRD.md`. All logic must be tested locally with sample data before deployment.

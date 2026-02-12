@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+/samples/woocommerce_raw/*
+!/samples/woocommerce_raw/.gitkeep
+/samples/flattened_orders/*
+!/samples/flattened_orders/.gitkeep
